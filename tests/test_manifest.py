@@ -555,6 +555,6 @@ class Manifest(TestSuite):
                 "permission to have the app ready to be accessed right after installation."
             )
 
-        @test()
-        def manifest_schema(self: "Manifest") -> TestResult:
-            yield from validate_schema("manifest", json.loads(manifest_v2_schema()), self.manifest)
+    @test()
+    def manifest_schema(self: "Manifest") -> TestResult:
+        yield from validate_schema("manifest", json.loads(manifest_v2_schema()), self.manifest)
